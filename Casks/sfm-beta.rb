@@ -1,6 +1,6 @@
 cask "sfm-beta" do
-  version "1.15.0-alpha.18"
-  sha256 "7ee1aa6eb683a359d3b97407a36af14d76c036280423c7bc78c0e2e61723dcc9"
+  version "1.15.0-beta.1"
+  sha256 "243f65b27f20aff254156feefb1d670e88c84993835111e2805994a89e2d83a3"
 
   url "https://github.com/SagerNet/sing-box/releases/download/v#{version}/SFM-#{version}-Universal.pkg",
       verified: "github.com/SagerNet/sing-box/"
